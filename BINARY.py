@@ -1,0 +1,7 @@
+num=int(input("enter decimal number:"))
+binary=bin(num)
+print("Binary:",binary)
+#decimal to octal
+num=int(input("enter the decimal number:"))
+octal=oct(num)
+print("octal:",octal)
